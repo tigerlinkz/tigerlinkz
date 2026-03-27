@@ -10,8 +10,7 @@ use anchor_spl::{
     token::{self, Burn, Mint, MintTo, Token, TokenAccount, Transfer},
 };
 
-declare_id!("DGGTojLqQoTpH3PE1sPies8w8SjoEPkXkCMxnJNR8ZKH"); // <-- set to your deployed devnet Program ID
-//declare_id!("CStX9ScRinhwjwqyZFr7FtBZn9okcNt2Mq4vXx5rsUxk");
+declare_id!("DGGTojLqQoTpH3PE1sPies8w8SjoEPkXkCMxnJNR8ZKH");
 // ──────────────────────────────────────────────────────────────────────────────
 // CONSTANTS & SEEDS
 // ──────────────────────────────────────────────────────────────────────────────
