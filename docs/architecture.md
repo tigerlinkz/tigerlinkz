@@ -96,7 +96,7 @@ This token is the on-chain settlement/value-transfer layer on Solana.
 ### Conversion Rule
 A backend-enforced sync/conversion rule connects the two systems:
 
-> **1000 Tiger = 1 TGBW**
+> **1000 Tiger = 1 TGBW (Tigerlinkz)**
 
 This conversion is not treated as uncontrolled gameplay-side token issuance. It is validated and processed through the backend before any wallet-approved on-chain action occurs.
 
@@ -130,7 +130,7 @@ TigerLinkz is designed to reduce trust assumptions by separating concerns.
 - no discretionary reward assignment
 - no hidden transaction execution
 
-This architecture supports the whitepaper’s design goal of deterministic, mechanically enforced settlement rather than operator discretion.  [oai_citation:0‡TigerLinkz_Whitepaper_Full.pdf](sediment://file_00000000f3d871fd996ba93e281f0422)
+This architecture supports the whitepaper’s design goal of deterministic, mechanically enforced settlement rather than operator discretion.  [TigerLinkz Whitepaper](docs/whitepaper/tigerlinkz-whitepaper.pdf)
 
 ---
 
@@ -150,7 +150,7 @@ This design provides:
 - **Deterministic enforcement**
   - because outcome and settlement rules are predefined, not manually decided
 
-This matches the TigerLinkz whitepaper emphasis on deterministic game states, predefined settlement logic, and bounded trust.  [oai_citation:1‡TigerLinkz_Whitepaper_Full.pdf](sediment://file_00000000f3d871fd996ba93e281f0422)  [oai_citation:2‡TigerLinkz_Whitepaper_Full.pdf](sediment://file_00000000f3d871fd996ba93e281f0422)
+This matches the TigerLinkz whitepaper emphasis on deterministic game states, predefined settlement logic, and bounded trust.  [TigerLinkz Whitepaper](docs/whitepaper/tigerlinkz-whitepaper.pdf)
 
 ---
 

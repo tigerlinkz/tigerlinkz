@@ -36,7 +36,7 @@ No hidden signing occurs.
 The backend:
 
 - Validates gameplay state and eligibility
-- Applies conversion rules (e.g., 1000 Tiger → 1 TGBW)
+- Applies conversion rules (e.g., 1000 Tiger → 1 TGBW (Tigerlinkz))
 - Constructs a Solana transaction
 - Serializes and returns it to the client
 
@@ -83,7 +83,8 @@ All settlement follows predefined rules:
 
 As defined in the system design:
 
-> Settlement is enforced mechanically based on observable outcomes.  [oai_citation:1‡TigerLinkz_Whitepaper_Full.pdf](sediment://file_00000000f3d871fd996ba93e281f0422)
+> Settlement is enforced mechanically based on observable outcomes.  
+[TigerLinkz Whitepaper](docs/whitepaper/tigerlinkz-whitepaper.pdf)
 
 ---
 
