@@ -112,7 +112,7 @@ TigerLinkz uses a **rule-based sync mechanism** to connect gameplay and blockcha
 
 ### Conversion Rule
 
-> **1000 Tiger = 1 TGBW**
+> **1000 Tiger = 1 TGBW (Tigerlinkz)**
 
 Important properties:
 - No automatic token minting directly from gameplay
